@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>CHIGUSA TIRE｜デザイン案 06 全面写真(動画)型</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Anton&family=Noto+Sans+JP:wght@400;500;700;900&family=Shippori+Mincho:wght@500;700;800&family=Zen+Maru+Gothic:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b0b0b;--bg2:#161616;--ink:#fff;--sub:#bbb;--ac:#c2405c;--line:#333;--fh:"Noto Sans JP",sans-serif;--fe:Anton,Impact,sans-serif;--fb:"Noto Sans JP",sans-serif;--r:0px;--hdbg:rgba(11,11,11,.92);--hdink:#fff;--hdink2:#fff;--cbg:#161616;--cink:#fff}
+
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:var(--fb);line-height:1.8;font-size:16px;overflow-x:hidden}
+a{color:inherit;text-decoration:none}video{display:block}
+.in{width:min(1160px,92vw);margin:0 auto}
+.hd{position:fixed;z-index:50;top:0;left:0;right:0;display:flex;align-items:center;justify-content:space-between;padding:22px 40px;transition:.35s;color:var(--hdink)}
+.hd.scrolled{padding:12px 40px;background:var(--hdbg);color:var(--hdink2);box-shadow:0 2px 18px rgba(0,0,0,.14)}
+.logo{font-family:var(--fh);font-size:24px;font-weight:800;letter-spacing:.14em}
+.hd nav{display:flex;gap:30px;font-size:14px;font-weight:700}
+.hd nav a{position:relative;padding:4px 0}
+.hd nav a::after{content:"";position:absolute;left:0;bottom:0;width:100%;height:2px;background:var(--ac);transform:scaleX(0);transform-origin:left;transition:.3s}
+.hd nav a:hover::after{transform:scaleX(1)}
+.tel{font-weight:900;font-size:18px;border:2px solid currentColor;padding:6px 20px;border-radius:var(--r);transition:.25s}
+.tel:hover{background:var(--ac);border-color:var(--ac);color:#fff}
+.hero{position:relative;min-height:100vh;display:flex;align-items:center;overflow:hidden}
+.hero .bg{position:absolute;inset:0;background-size:cover;background-position:center}
+.hero h1{font-family:var(--fh);line-height:1.2}
+.kb{animation:kb 16s ease-out both}@keyframes kb{from{transform:scale(1)}to{transform:scale(1.13)}}
+.a{opacity:0;animation:up 1s cubic-bezier(.2,.7,.2,1) forwards;animation-delay:calc(var(--i)*.18s + .2s)}
+@keyframes up{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
+.scroll{position:absolute;z-index:3;left:50%;bottom:0;font-size:11px;letter-spacing:.3em;color:#fff;writing-mode:vertical-rl;padding-bottom:64px}
+.scroll::after{content:"";position:absolute;left:50%;bottom:0;width:1px;height:54px;background:#fff;transform-origin:top;animation:sl 1.8s ease-in-out infinite}
+@keyframes sl{0%{transform:scaleY(0)}60%{transform:scaleY(1)}100%{transform:scaleY(1);opacity:0}}
+.sec{padding:110px 0}
+.st{margin-bottom:48px}.st small{display:block;font-family:var(--fe);color:var(--ac);letter-spacing:.2em;font-size:14px}
+.st h2{font-family:var(--fh);font-size:40px;line-height:1.3}
+.rv{opacity:0;transform:translateY(36px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1),box-shadow .3s;transition-delay:calc(var(--d,0)*.12s)}
+.rv.on{opacity:1;transform:none}
+.ph{background-size:cover;background-position:center}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.card{background:var(--bg2);border-radius:var(--r);overflow:hidden}
+.card .phw{overflow:hidden;height:230px}.card .ph{height:100%;transition:transform .7s}
+.card:hover .ph{transform:scale(1.08)}
+.card .tx{padding:24px 26px 30px}.card b{font-family:var(--fe);color:var(--ac);font-size:15px;letter-spacing:.1em}
+.card h3{font-family:var(--fh);font-size:24px;margin:2px 0 8px}.card p{color:var(--sub);font-size:15px}
+.steps{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:26px 22px}
+.steps li{position:relative}.steps .phw{overflow:hidden;height:250px;border-radius:var(--r)}.steps .ph{height:100%;transition:transform .7s}
+.steps li:hover .ph{transform:scale(1.08)}
+.steps b{position:absolute;left:14px;top:2px;font-family:Anton,Impact,sans-serif;font-size:64px;line-height:1.1;color:#fff;text-shadow:0 0 14px rgba(0,0,0,.6);font-weight:400;pointer-events:none}
+.steps h3{font-size:19px;margin-top:12px}.steps p{font-size:14px;color:var(--sub)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.split .big{height:480px;border-radius:var(--r)}
+.split ul{list-style:none}.split li{padding:22px 0;border-bottom:1px solid var(--line)}
+.split li h3{font-family:var(--fh);font-size:22px}.split li h3 i{font-style:normal;font-family:var(--fe);color:var(--ac);margin-right:14px}
+.split li p{color:var(--sub);font-size:15px}
+.nums .row{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}
+.nums .n{font-family:var(--fe);font-size:84px;line-height:1.1;color:var(--ac)}.nums .n small{font-size:.3em;margin-left:.2em;font-family:var(--fb);font-weight:700}
+.nums p{font-weight:700}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:210px;gap:10px}
+.gal figure{overflow:hidden;position:relative;border-radius:var(--r)}.gal figure:nth-child(1),.gal figure:nth-child(6){grid-column:span 2;grid-row:span 2}
+.gal .ph{position:absolute;inset:0;transition:transform .8s,filter .5s}.gal figure:hover .ph{transform:scale(1.08)}
+.gal figcaption{position:absolute;left:0;bottom:0;background:var(--bg);color:var(--ink);font-size:12px;padding:4px 12px;letter-spacing:.08em;transform:translateY(100%);transition:.3s}.gal figure:hover figcaption{transform:none}
+.faq .in{width:min(860px,92vw)}
+.faq details{border-bottom:1px solid var(--line);padding:20px 4px}
+.faq summary{cursor:pointer;font-weight:700;font-size:18px;list-style:none;display:flex;justify-content:space-between;gap:20px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--ac);font-size:26px;line-height:1;transition:.3s}.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{color:var(--sub);padding-top:10px;animation:up .4s}
+.contact{background:var(--cbg);color:var(--cink)}
+.contact .st small{color:inherit;opacity:.75}
+.contact .grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start}
+.bigtel{font-family:Anton,Impact,sans-serif;font-size:62px;line-height:1.3;display:block;letter-spacing:.02em}
+.hrs{font-size:14px;opacity:.8}
+.line{display:inline-block;background:#06c755;color:#fff;font-weight:900;padding:14px 34px;border-radius:999px;transition:.25s}
+.line:hover{transform:translateY(-3px);box-shadow:0 10px 20px rgba(0,0,0,.25)}
+.contact .line{margin-top:20px}
+form{background:#fff;color:#222;padding:30px;border-radius:var(--r);display:grid;gap:12px}
+form input,form textarea{font:inherit;padding:12px 14px;border:1px solid #ccc;border-radius:6px;width:100%;background:#fff;color:#111}
+form input:focus,form textarea:focus{outline:2px solid var(--ac);border-color:transparent}
+.btn{display:inline-block;background:var(--ac);color:#fff;font:inherit;font-weight:900;padding:15px 36px;border:0;border-radius:var(--r);cursor:pointer;transition:.25s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 10px 22px rgba(0,0,0,.25)}
+.msg{display:none;font-size:14px;color:#c0392b;font-weight:700}
+footer{padding:36px 0;text-align:center;font-size:13px;color:var(--sub);background:var(--bg)}
+.back{position:fixed;z-index:60;left:16px;bottom:16px;background:rgba(20,20,20,.82);color:#fff;font-size:12px;padding:8px 16px;border-radius:999px}
+.back:hover{background:#000}
+.sp{display:none}
+@media(max-width:899px){body>*:not(.sp){display:none!important}body{overflow:hidden}.sp{display:flex;min-height:100vh;align-items:center;justify-content:center;text-align:center;padding:24px;font-family:"Noto Sans JP",sans-serif;background:#fff;color:#222;flex-direction:column;gap:10px}.sp b{font-size:20px}.sp span{font-size:14px;color:#666}.sp a{margin-top:14px;font-size:14px;text-decoration:underline;color:#222}}
+
+
+.logo{font-weight:900;letter-spacing:.2em}.tel{border-radius:999px;border-width:1px}
+.h6 video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.h6::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.5),rgba(0,0,0,0) 30%,rgba(0,0,0,0) 48%,rgba(0,0,0,.82))}
+.h6{align-items:flex-end}.h6 .in{position:relative;z-index:2;padding-bottom:100px}
+.h6 h1{font-size:min(10.5vw,150px);font-weight:900;letter-spacing:.02em}
+.h6 h1 span{display:inline-block;opacity:0;animation:up .9s cubic-bezier(.2,.7,.2,1) forwards;animation-delay:calc(var(--i)*.09s + .4s)}
+.h6 .ld{letter-spacing:.14em;margin-top:10px}
+.service{padding:0}.service .in{width:100%}.service .st{display:none}.cards{gap:0}.card{position:relative}.card .phw{height:460px}
+.card .tx{position:absolute;left:0;right:0;bottom:0;padding:90px 30px 28px;background:linear-gradient(transparent,rgba(0,0,0,.88))}.card p{color:#ddd}
+.st h2{font-weight:900;font-size:46px}.gallery{padding-top:0}
+.contact .btn{background:#8f1d33}
+
+</style>
+</head>
+<body>
+<header class="hd"><a class="logo" href="#">CHIGUSA TIRE</a><nav><a href="#service">サービス</a><a href="#flow">作業の流れ</a><a href="#gallery">現場の写真</a><a href="#contact">お問い合わせ</a></nav><a class="tel" href="tel:0276553421">☎ 0276-55-3421</a></header>
+<section class="hero h6"><video src="../web/hero.mp4" poster="../web/p73.jpg" autoplay muted loop playsinline></video><div class="in"><h1><span style="--i:0">現</span><span style="--i:1">場</span><span style="--i:2">ま</span><span style="--i:3">で</span><span style="--i:4">、</span><span style="--i:5">行</span><span style="--i:6">く</span><span style="--i:7">。</span></h1><p class="ld a" style="--i:6">トラックタイヤの販売・出張交換｜群馬県太田市 CHIGUSA JAPAN</p></div><div class="scroll">SCROLL</div></section>
+<section id="service" class="sec service"><div class="in"><div class="st rv"><small>SERVICE</small><h2>サービス</h2></div><div class="cards"><article class="card rv" style="--d:0"><div class="phw"><div class="ph" style="background-image:url(../web/p81.jpg);background-position:center" ></div></div><div class="tx"><b>01</b><h3>タイヤ販売</h3><p>大型から小型まで、用途と走り方に合わせてご提案します。</p></div></article><article class="card rv" style="--d:1"><div class="phw"><div class="ph" style="background-image:url(../web/p73.jpg);background-position:center" ></div></div><div class="tx"><b>02</b><h3>出張交換</h3><p>作業車でお伺いし、車庫や駐車場でその場で交換します。</p></div></article><article class="card rv" style="--d:2"><div class="phw"><div class="ph" style="background-image:url(../web/p88.jpg);background-position:center" ></div></div><div class="tx"><b>03</b><h3>安全点検</h3><p>空気圧・摩耗・締め付けを確認し、交換時期の目安もお伝えします。</p></div></article></div></div></section>
+<section id="flow" class="sec flow"><div class="in"><div class="st rv"><small>FLOW</small><h2>作業の流れ</h2></div><ol class="steps"><li class="rv" style="--d:0"><div class="phw"><div class="ph" style="background-image:url(../web/p89.jpg);background-position:center" ></div></div><div class="tx"><b>1</b><h3>作業車で到着</h3><p>チェンジャーと発電機を積んだ作業車で、ご指定の場所へ伺います。</p></div></li><li class="rv" style="--d:1"><div class="phw"><div class="ph" style="background-image:url(../web/p76.jpg);background-position:center" ></div></div><div class="tx"><b>2</b><h3>タイヤを下ろす</h3><p>新しいタイヤをスロープで下ろし、車両の横に並べます。</p></div></li><li class="rv" style="--d:2"><div class="phw"><div class="ph" style="background-image:url(../web/p10.jpg);background-position:center 30%" ></div></div><div class="tx"><b>3</b><h3>ホイールを外す</h3><p>インパクトレンチでナットを外し、タイヤを取り外します。</p></div></li><li class="rv" style="--d:0"><div class="phw"><div class="ph" style="background-image:url(../web/p56.jpg);background-position:center" ></div></div><div class="tx"><b>4</b><h3>車上で組み換え</h3><p>作業車の荷台で、古いタイヤから新しいタイヤへ組み換えます。</p></div></li><li class="rv" style="--d:1"><div class="phw"><div class="ph" style="background-image:url(../web/p37.jpg);background-position:center 20%" ></div></div><div class="tx"><b>5</b><h3>空気圧を合わせる</h3><p>充填機で規定の空気圧に合わせます。</p></div></li><li class="rv" style="--d:2"><div class="phw"><div class="ph" style="background-image:url(../web/p88.jpg);background-position:center" ></div></div><div class="tx"><b>6</b><h3>締め付け・確認</h3><p>規定の力で締め付け、最後にもう一度確認します。</p></div></li></ol></div></section>
+<section id="gallery" class="sec gallery"><div class="in"><div class="st rv"><small>GALLERY</small><h2>現場の写真</h2></div><div class="gal"><figure class="rv" style="--d:0"><div class="ph" style="background-image:url(../web/p11.jpg);background-position:center" ></div><figcaption>01　大型車の前輪を交換</figcaption></figure><figure class="rv" style="--d:1"><div class="ph" style="background-image:url(../web/p24.jpg);background-position:center" ></div><figcaption>02　空気充填機</figcaption></figure><figure class="rv" style="--d:2"><div class="ph" style="background-image:url(../web/p81.jpg);background-position:center" ></div><figcaption>03　積んでいくタイヤ</figcaption></figure><figure class="rv" style="--d:3"><div class="ph" style="background-image:url(../web/p67.jpg);background-position:center" ></div><figcaption>04　作業車を横付け</figcaption></figure><figure class="rv" style="--d:0"><div class="ph" style="background-image:url(../web/p35.jpg);background-position:center" ></div><figcaption>05　ホイール</figcaption></figure><figure class="rv" style="--d:1"><div class="ph" style="background-image:url(../web/p02.jpg);background-position:center" ></div><figcaption>06　出張作業車</figcaption></figure><figure class="rv" style="--d:2"><div class="ph" style="background-image:url(../web/p09.jpg);background-position:center" ></div><figcaption>07　現場での作業</figcaption></figure><figure class="rv" style="--d:3"><div class="ph" style="background-image:url(../web/p86.jpg);background-position:center" ></div><figcaption>08　後輪の交換</figcaption></figure><figure class="rv" style="--d:0"><div class="ph" style="background-image:url(../web/p80.jpg);background-position:center" ></div><figcaption>09　作業車の荷台</figcaption></figure><figure class="rv" style="--d:1"><div class="ph" style="background-image:url(../web/p64.jpg);background-position:center" ></div><figcaption>10　車上での組み換え</figcaption></figure></div></div></section>
+<section id="contact" class="sec contact"><div class="in"><div class="grid"><div class="rv"><div class="st"><small>CONTACT</small><h2>ご相談・お見積り</h2></div><p>タイヤのサイズや本数が分からなくても大丈夫です。まずはお電話かLINEでご相談ください。</p><a class="bigtel" href="tel:0276553421">0276-55-3421</a><p class="hrs">受付時間　平日 8:00〜17:00</p><a class="line" href="#contact">LINEで相談する</a></div><form class="rv" style="--d:1"><input placeholder="会社名" required><input placeholder="お名前" required><input placeholder="電話番号"><input placeholder="車種・タイヤサイズ(分かる範囲で)"><textarea rows="4" placeholder="ご相談内容"></textarea><button class="btn">この内容で相談する</button><p class="msg">※デザイン確認用のサンプルのため、送信はされません。</p></form></div></div></section>
+<footer><div class="in">株式会社CHIGUSA JAPAN　群馬県太田市<br>※デザイン確認用のサンプルページです。文言・数字は仮のものです。</div></footer>
+
+<a class="back" href="../">← デザイン一覧へ戻る</a>
+<div class="sp"><b>スマホ版は未対応です</b><span>お手数ですが、パソコンでご覧ください。</span><a href="../">デザイン一覧へ戻る</a></div>
+<script>
+(function(){
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var t=e.target;t.classList.add('on');io.unobserve(t);
+ setTimeout(function(){t.style.removeProperty('--d')},1600);
+ t.querySelectorAll('[data-count]').forEach(count);if(t.hasAttribute('data-count'))count(t);}})},{threshold:.18});
+document.querySelectorAll('.rv').forEach(function(e){io.observe(e)});
+function count(el){var to=+el.dataset.count,t0=null,d=1500;function f(t){if(!t0)t0=t;var p=Math.min(1,(t-t0)/d);p=1-Math.pow(1-p,3);el.firstChild.nodeValue=Math.round(to*p);if(p<1)requestAnimationFrame(f)}requestAnimationFrame(f)}
+var hd=document.querySelector('.hd'),bar=document.querySelector('.fixbar'),px=document.querySelectorAll('[data-px]');
+function sc(){var y=window.scrollY;hd.classList.toggle('scrolled',y>40);if(bar)bar.classList.toggle('show',y>500);
+ px.forEach(function(e){e.style.transform='translateY('+(y*parseFloat(e.dataset.px))+'px)'})}
+window.addEventListener('scroll',sc,{passive:true});sc();
+document.querySelectorAll('form').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();f.querySelector('.msg').style.display='block'})});
+var sl=document.querySelector('.slides');
+if(sl){var ps=sl.querySelectorAll('.ph'),lb=sl.querySelector('.slb'),br=sl.querySelector('.bar'),i=-1;
+ function nx(){i=(i+1)%ps.length;ps.forEach(function(p,k){p.classList.toggle('cur',k===i)});
+  lb.innerHTML='<b>STEP '+(i+1)+'</b>'+ps[i].dataset.t;br.classList.remove('run');void br.offsetWidth;br.classList.add('run')}
+ nx();setInterval(nx,3300)}
+})();
+</script>
+</body>
+</html>
